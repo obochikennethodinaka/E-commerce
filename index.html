@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../font-awesome-4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <title>Document</title>
+    <style>
+                #parent {
+            position: fixed;
+            z-index: 10;
+            height: 80px;
+            background-color: white;
+            width: 100%;
+
+        }
+    </style>
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-3" id="parent">
+  <div class="container-fluid">
+    
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="https://getbootstrap.com/docs/5.3/assets/brand/bootstrap-logo.svg" alt="Logo" width="30" height="24" class="me-2">
+      <span class="fw-bold">TECHNO</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      
+      <div class="offcanvas-body">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">HOME</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Web Design</a></li>
+              <li><a class="dropdown-item" href="#">SEO</a></li>
+            </ul>
+          </li>
+          
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">SHOP</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Web Design</a></li>
+              <li><a class="dropdown-item" href="#">SEO</a></li>
+            </ul>
+          </li>
+
+            <li class="nav-item"><a class="nav-link" href="#">COLLECTION</a></li>
+          
+           <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">PAGES</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Web Design</a></li>
+              <li><a class="dropdown-item" href="#">SEO</a></li>
+            </ul>
+          </li>
+           <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">BLOG</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Web Design</a></li>
+              <li><a class="dropdown-item" href="#">SEO</a></li>
+            </ul>
+          </li>
+              <li class="nav-item"><a class="nav-link" href="#">CONTACT US</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center mt-3 mt-lg-0">
+          <form class="d-flex me-3 flex-grow-1 flex-lg-grow-0">
+            <div class="input-group">
+              <input class="form-control" type="search" placeholder="Search">
+              <button class="btn btn-primary" type="submit"><i class="fa fa-search" style="color: black;"></i></button>
+            </div>
+          </form>
+          
+          <a href="#" class="btn btn-outline-dark position-relative ms-2">
+            <i class="bi bi-cart3"></i>
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+          </a>
+        </div>
+      </div>
+    </div> </div>
+</nav>
+
+
+
+<div  id="splitCarousel" class="container-fluid carousel slide bg-light" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    
+    <div class="carousel-item active">
+      <div class="container">
+        <div class="row align-items-center" style="min-height: 500px;">
+          <div class="col-md-6 text-center text-md-start order-2 order-md-1">
+            <p class="fw-bold lead text-muted">Smart Products</p>
+            <h2 class=" display-4 fw-bold">Summer Offer 2025 Collection.</h2>
+            <button class="btn btn-outline-primary btn-lg">Get Started</button>
+          </div>
+          <div class="col-md-6 order-1 order-md-2 my-5">
+            <img src="../images/e-commerce.png" class="d-block w-100 rounded " alt="Analytics">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="container">
+        <div class="row align-items-center" style="min-height: 500px;">
+          <div class="col-md-6 text-center text-md-start order-2 order-md-1">
+          <p class="fw-bold lead text-muted">Smart Products</p>
+            <h2 class=" display-4 fw-bold">Summer Offer 2025 Collection.</h2>
+            <button class="btn btn-outline-dark btn-lg">Learn More</button>
+          </div>
+          <div class="col-md-6 order-1 order-md-2 my-5">
+            <img src="../images/e-commerce1.png" class="d-block w-100 rounded " alt="Connectivity">
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- <button class="carousel-control-prev" type="button" data-bs-target="#splitCarousel" data-bs-value="prev">
+    <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+  </button> -->
+  <!-- <button class="carousel-control-next" type="button" data-bs-target="#splitCarousel" data-bs-value="next">
+    <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+  </button> -->
+</div>
+
+ <a href="#" class="anchor"><i class="fa fa-arrow-up" style="color: black;"></i></a>
+
+<div class="container  my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-3 d-flex text-center justify-content-center">
+            <div class="col-md-3">
+                <img src="https://flone.jamstacktemplates.dev/assets/img/icon-img/support-1.png" class="img-fluid text-center" alt="">
+            </div>
+              <div class="col-md-9 justify-content-center ">
+                <h6 class="">Free Shipping</h6>
+                <h6 class="">Free Shipping On All Order</h6>
+            </div>
+        </div>
+           <div class="col-md-3 d-flex text-center justify-content-center ">
+            <div class="col-md-3">
+                <img src="https://flone.jamstacktemplates.dev/assets/img/icon-img/support-2.png" class="img-fluid" alt="">
+            </div>
+              <div class="col-md-9 text-center ">
+                <h6>Support 24/7</h6>
+                <h6>Free Shipping On All Order</h6>
+            </div>
+        </div>
+         <div class="col-md-3 d-flex text-center justify-content-center">
+            <div class="col-md-3">
+                <img src="https://flone.jamstacktemplates.dev/assets/img/icon-img/support-3.png" class="img-fluid" alt="">
+            </div>
+              <div class="col-md-9 text-center">
+                <h6>Money Return</h6>
+                <h6>Free Shipping On All Order</h6>
+            </div>
+        </div>
+          <div class="col-md-3 d-flex text-center justify-content-center">
+            <div class="col-md-3">
+                <img src="https://flone.jamstacktemplates.dev/assets/img/icon-img/support-4.png" class="img-fluid" alt="">
+            </div>
+              <div class="col-md-9 text-center ">
+                <h6>Order Discount</h6>
+                <h6>Free Shipping On All Order</h6>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container my-5">
+    <div class="text-center fw-bold">
+        <h1 style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">DAILY DEALS</h1>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-4">
+            <h4 class="text-center" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">New Arrivals</h4>
+        </div>
+           <div class="col-md-4">
+            <h4 class="text-center" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Best Sellers</h4>
+        </div>
+           <div class="col-md-4">
+            <h4 class="text-center" style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">Sale Items</h4>
+        </div>
+    </div>
+</div>
+
+<!-- <ul class="container justify-content-center nav nav-pills my-5">
+        <li class="nav-item"><a href="#home" class="nav-link active" data-bs-toggle="pill">Home</a></li>
+        <li class="nav-item"><a href="#about" class="nav-link" data-bs-toggle="pill">About</a></li>
+        <li class="nav-item"><a href="#contactUs" class="nav-link" data-bs-toggle="pill">Contact Us</a></li>
+        <li class="nav-item"><a href="#login" class="nav-link" data-bs-toggle="pill">Login</a></li>
+    </ul>
+
+    <div class="tab-content">
+        <div class="tab-pane container active" id="home">
+            <div class="display-5 fw-bold">Home</div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                Maiores praesentium nesciunt a, asperiores neque impedit ipsa ill
+                um modi suscipit incidunt nobis hic eos cum, eius quaerat voluptatem tempora, iste excepturi aliqu
+                am necessitatibus aut nostrum? Amet accusamus ipsum tenetur delectus!</p>
+        </div>
+
+        <div class="tab-pane container" id="about">
+            <div class="display-5 fw-bold">About</div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                 Quidem sequi cupiditate quibusdam eligendi deleniti
+                 impedit exercitationem quisquam saepe assumenda quaerat.</p>
+        </div>
+        
+        <div class="tab-pane container" id="contactUs">
+            <div class="display-5 fw-bold">Conatact Us</div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                Maiores praesentium nesciunt a, asperiores neque impedit ipsa ill
+                um modi suscipit incidunt nobis hic eos cum, eius quaerat voluptatem tempora, iste excepturi aliqu
+                am necessitatibus aut nostrum? Amet accusamus ipsum tenetur delectus!</p>
+        </div>
+
+        <div class="tab-pane container" id="login">
+            <div class="display-5 fw-bold">Login</div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                 Quidem sequi cupiditate quibusdam eligendi deleniti
+                 impedit exercitationem quisquam saepe assumenda quaerat.</p>
+        </div>
+    </div> -->
+
+
+    <div class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-md-3">
+                <img src="../images/8.jpg" class="img-fluid" alt="">
+                <div class="container my-5 justify-content-center ">
+                    <h6 class="text-center">Lorem ipsum dolor sit amet  </h6>
+                    <div class="d-flex justify-content-center my-3">  <b class="fa fa-star justify-content-center d-flex al" style="color: yellow;"></b>
+                      <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                        <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                          <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                           <b class="fa fa-star justify-content-center d-flex" ></b>
+                        </div>
+                          <div class="d-flex justify-content-center my-3">  
+                            <b class="fa fa-euro justify-content-center d-flex al" style="color: black;"><span class="ms-2 fw-bold">35.6</span></b>
+                        </div>
+                  
+                </div>
+            </div>
+                  <div class="col-md-3">
+                <img src="../images/6.jpg" class="img-fluid" alt="">
+                <div class="container my-5 justify-content-center ">
+                    <h6 class="text-center">Lorem ipsum dolor sit amet  </h6>
+                    <div class="d-flex justify-content-center">  <b class="fa fa-star justify-content-center d-flex al" style="color: yellow;"></b>
+                      <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                        <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                          <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                           <b class="fa fa-star justify-content-center d-flex"  style="color: yellow;" ></b>
+                        </div>
+                          <div class="d-flex justify-content-center my-3">  
+                            <b class="fa fa-euro justify-content-center d-flex al ms-2" style="color: black;">26.87 - <span style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 2px;"> $100.00</span> </b>
+                        </div>
+                  
+                </div>
+            </div>
+                <div class="col-md-3">
+                <img src="../images/30.jpg" class="img-fluid" alt="">
+                <div class="container my-5 justify-content-center ">
+                    <h6 class="text-center">Lorem ipsum dolor sit amet  </h6>
+                    <div class="d-flex justify-content-center">  <b class="fa fa-star justify-content-center d-flex al" style="color: yellow;"></b>
+                      <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                        <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                          <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                           <b class="fa fa-star justify-content-center d-flex"  style="color: yellow;"></b>
+                        </div>
+                          <div class="d-flex justify-content-center my-3">  
+                             <b class="fa fa-euro justify-content-center d-flex al ms-2" style="color: black;">26.87 - <span style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 2px;"> $100.00</span> </b>
+                        </div>
+                  
+                </div>
+            </div>
+                <div class="col-md-3">
+                <img src="../images/1.jpg" class="img-fluid" alt="">
+                <div class="container my-5 justify-content-center ">
+                    <h6 class="text-center">Lorem ipsum dolor sit amet  </h6>
+                    <div class="d-flex justify-content-center">  <b class="fa fa-star justify-content-center d-flex al" style="color: yellow;"></b>
+                      <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                        <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                          <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                           <b class="fa fa-star justify-content-center d-flex"  style="color: yellow;"></b>
+                        </div>
+                          <div class="d-flex justify-content-center my-3">  
+                           <b class="fa fa-euro justify-content-center d-flex al ms-2" style="color: black;">19.85 - <span style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 2px;"> $100.00</span> </b>
+                        </div>
+                  
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+       <div class="container ">
+        <div class="row justify-content-center">
+            <div class="col-md-3">
+                <img src="../images/28.jpg" class="img-fluid" alt="">
+                <div class="container my-5 justify-content-center ">
+                    <h6 class="text-center">Lorem ipsum dolor sit amet  </h6>
+                    <div class="d-flex justify-content-center my-3">  <b class="fa fa-star justify-content-center d-flex al" style="color: yellow;"></b>
+                      <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                        <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                          <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                            <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                      
+                        </div>
+                          <div class="d-flex justify-content-center my-3">  
+                           <b class="fa fa-euro justify-content-center d-flex al" style="color: black;"><span class="ms-2 fw-bold">19.85</span></b>
+                        </div>
+                  
+                </div>
+            </div>
+                  <div class="col-md-3">
+                <img src="../images/2.jpg" class="img-fluid" alt="">
+                <div class="container my-5 justify-content-center ">
+                    <h6 class="text-center">Lorem ipsum dolor sit amet  </h6>
+                    <div class="d-flex justify-content-center">  <b class="fa fa-star justify-content-center d-flex al" style="color: yellow;"></b>
+                      <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                        <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                          <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                           <b class="fa fa-star justify-content-center d-flex"  style="color: yellow;" ></b>
+                        </div>
+                          <div class="d-flex justify-content-center my-3">  
+                           <b class="fa fa-euro justify-content-center d-flex al ms-2" style="color: black;">33.3 - <span style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 2px;"> $100.00</span> </b>
+                        </div>
+                  
+                </div>
+            </div>
+                <div class="col-md-3">
+                <img src="../images/29.jpg" class="img-fluid" alt="">
+                <div class="container my-5 justify-content-center ">
+                    <h6 class="text-center">Lorem ipsum dolor sit amet  </h6>
+                    <div class="d-flex justify-content-center">  <b class="fa fa-star justify-content-center d-flex al" style="color: yellow;"></b>
+                      <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                        <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                          <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                           <b class="fa fa-star justify-content-center d-flex"  style="color: yellow;"></b>
+                        </div>
+                          <div class="d-flex justify-content-center my-3">  
+                          <b class="fa fa-euro justify-content-center d-flex al ms-2" style="color: black;">33.3 - <span style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 2px;"> $100.00</span> </b>
+                        </div>
+                  
+                </div>
+            </div>
+                <div class="col-md-3">
+                <img src="../images/90.jpg" class="img img-fluid" alt="">
+                <div class="container my-5 justify-content-center ">
+                    <h6 class="text-center">Lorem ipsum dolor sit amet  </h6>
+                    <div class="d-flex justify-content-center">  <b class="fa fa-star justify-content-center d-flex al" style="color: yellow;"></b>
+                      <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                        <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                          <b class="fa fa-star justify-content-center d-flex" style="color: yellow;"></b>
+                           <b class="fa fa-star justify-content-center d-flex"  style="color: yellow;"></b>
+                        </div>
+                          <div class="d-flex justify-content-center my-3">  
+                             <b class="fa fa-euro justify-content-center d-flex al ms-2" style="color: black;">11.2 - <span style="text-decoration: line-through; text-decoration-color: red; text-decoration-thickness: 2px;"> $100.00</span> </b>
+                        </div>
+                  
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    
+
+    <!-- <div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-6 col-lg-4">
+      
+      <div class="card  text-white border-0 shadow" style="height: 400px; overflow: hidden;">
+        
+        <img src="../images/e-commerce1.png" 
+             class="card-img h-100 w-100" 
+             alt="Starry Sky" 
+             style="object-fit: cover;">
+        
+        <div class="card-img-overlay d-flex flex-column justify-content-end align-items-center" 
+             style="background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 60%);">
+          
+          <div class="text-center pb-3">
+            <h3 class="card-title fw-bold m-0">Responsive Card</h3>
+            <p class="card-text small">Center-bottom alignment</p>
+          </div>
+          
+        </div>
+      </div>
+
+      
+
+    </div>
+  </div>
+</div> -->
+
+
+<div class="container py-5">
+  <div class="row g-4"> <div class="col-12 col-md-4">
+      <div class="card bg-light text-white border-0 shadow-sm h-100" style="min-height: 400px;">
+        <img src="../images/blog-details-2.jpg" class="card-img h-100 w-100" style="object-fit: cover;" alt="Lake">
+        <div class="card-img-overlay d-flex flex-column justify-content-end align-items-center" 
+             style="background: linear-gradient(to top, rgba(0,0,0,0.8), transparent 50%);">
+          <h5 class="card-title fw-bold">A Guide To Latest Trends</h5>
+             <h5 class="card-title fw-bold">By Admin</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-4">
+      <div class="card bg-light text-white border-0 shadow-sm h-100" style="min-height: 400px;">
+        <img src="../images/blog-details.jpg" class="card-img h-100 w-100" style="object-fit: cover;" alt="Forest">
+        <div class="card-img-overlay d-flex flex-column justify-content-end align-items-center" 
+             style="background: linear-gradient(to top, rgba(0,0,0,0.8), transparent 50%);">
+          <h5 class="card-title fw-bold">Five Ways To Lead A Happy Life</h5>
+             <h5 class="card-title fw-bold">By Admin</h5>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-md-4">
+      <div class="card bg-light text-white border-0 shadow-sm h-100" style="min-height: 400px;">
+        <img src="../images/blog-5.jpg" class="card-img h-100 w-100" style="object-fit: cover;" alt="Mountains">
+        <div class="card-img-overlay d-flex flex-column justify-content-end align-items-center" 
+             style="background: linear-gradient(to top, rgba(0,0,0,0.8), transparent 50%);">
+          <h5 class="card-title fw-bold">Tips On Having A Happy Life</h5>
+           <h5 class="card-title fw-bold">By Admin</h5>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- <div class="container product">
+    <h2>Product Name</h2>
+    <p>Price: $19.99</p> -->
+    <!-- Store product ID in a data attribute -->
+    <!-- <button class="add-to-cart-btn" data-product-id="123">Add to Cart</button>
+</div> -->
+
+
+<!-- <button id="add-to-cart" data-product-id="1">Add to Cart</button> -->
+
+
+<footer class="bg-secondary text-white pt-5 pb-4">
+  <div class="container text-center text-md-start">
+    <div class="row text-center text-md-start">
+
+      <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-info">Company Name</h5>
+        <p>Providing high-quality web solutions since 2024. Building the future one pixel at a time.</p>
+      </div>
+
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-info">Products</h5>
+        <p><a href="#" class="text-white text-decoration-none">Web Design</a></p>
+        <p><a href="#" class="text-white text-decoration-none">Development</a></p>
+        <p><a href="#" class="text-white text-decoration-none">Marketing</a></p>
+      </div>
+
+      <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+        <h5 class="text-uppercase mb-4 font-weight-bold text-info">Contact</h5>
+        <p><i class="fa fa-home mr-3"></i> Lagos, NG</p>
+        <p><i class="fa fa-envelope mr-3"></i> info@example.com</p>
+        <p><i class="fa fa-phone mr-3"></i> +234 812 345 6789</p>
+      </div>
+
+    </div>
+
+    <hr class="mb-4">
+
+    <div class="row align-items-center">
+      <div class="col-md-7 col-lg-8">
+        <p>© 2026 Copyright: <strong class="text-info">Heelz_Dev</strong></p>
+      </div>
+
+      <div class="col-md-5 col-lg-4">
+        <div class="text-center text-md-end">
+          <ul class="list-unstyled list-inline">
+            <li class="list-inline-item"><a href="#" class="btn-floating btn-sm text-white" style="font-size: 23px;"><i class="fa fa-facebook"></i></a></li>
+            <li class="list-inline-item"><a href="#" class="btn-floating btn-sm text-white" style="font-size: 23px;"><i class="fa fa-twitter"></i></a></li>
+            <li class="list-inline-item"><a href="#" class="btn-floating btn-sm text-white" style="font-size: 23px;"><i class="fa fa-linkedin"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- <div id="splitCarousel" class="carousel slide bg-light" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    
+    <div class="carousel-item active">
+      <div class="container">
+        <div class="row align-items-center" style="min-height: 500px;">
+          <div class="col-md-6 text-center text-md-start order-2 order-md-1">
+            <h2 class="display-4 fw-bold">Innovative Solutions</h2>
+            <p class="lead text-muted">We build digital products that scale with your business needs. Simple, clean, and effective.</p>
+            <button class="btn btn-primary btn-lg">Get Started</button>
+          </div>
+          <div class="col-md-6 order-1 order-md-2">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" class="d-block w-100 rounded shadow" alt="Analytics">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <div class="container">
+        <div class="row align-items-center" style="min-height: 500px;">
+          <div class="col-md-6 text-center text-md-start order-2 order-md-1">
+            <h2 class="display-4 fw-bold">Global Connectivity</h2>
+            <p class="lead text-muted">Connecting teams across the globe with high-speed cloud infrastructure and 24/7 support.</p>
+            <button class="btn btn-outline-dark btn-lg">Learn More</button>
+          </div>
+          <div class="col-md-6 order-1 order-md-2">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" class="d-block w-100 rounded shadow" alt="Connectivity">
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#splitCarousel" data-bs-value="prev">
+    <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#splitCarousel" data-bs-value="next">
+    <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+  </button>
+</div> -->
+
+
+
+<script src="../js/index.js"></script>
+</body>
+</html>
